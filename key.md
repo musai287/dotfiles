@@ -32,6 +32,7 @@ Questo documento contiene sia le scorciatoie personalizzate (Custom) sia i coman
 | `,` | Default | Rinomina la finestra corrente |
 | `p` | Default | Passa alla finestra (Tab) precedente *(Nota: 'n' è stato sovrascritto, usa 'w' per navigare)* |
 | `&` | Default | Chiudi (Kill) la finestra corrente |
+| `Ctrl+w`|  Custom | apre cheatsheet con glow |
 
 ### 🔲 Gestione Pannelli (Splits)
 | Scorciatoia | Tipo | Azione |
